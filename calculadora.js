@@ -11,9 +11,18 @@ const dividir = (a, b) => {
   return a / b;
 };
 
+const areaRetangulo = (largura, altura) => largura * altura;
+
+const areaCirculo = (raio) => Math.PI * raio * raio;
+
+const areaTriangulo = (base, altura) => (base * altura) / 2;
+
 module.exports = {
-  somar,
-  subtrair,
-  multiplicar,
-  dividir,
+    somar,
+    subtrair,
+    multiplicar,
+    dividir,
+    areaRetangulo,
+    areaCirculo,
+    areaTriangulo,
 };

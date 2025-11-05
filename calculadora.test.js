@@ -21,6 +21,9 @@ describe('Testar Calculadora', () => {
   test('Divisão com numerador zero deve retornar zero', () => {
     expect(calculadora.dividir(0, 5)).toBe(0);
   });
+  test('Subtração resultando em número negativo deve ser correta', () => {
+    expect(calculadora.subtrair(2, 5)).toBe(-3);
+  });
   test('Área do retângulo deve ser calculada corretamente', () => {
     expect(calculadora.areaRetangulo(4, 5)).toBe(20);
   });
